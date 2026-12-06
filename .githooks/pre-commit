@@ -1,6 +1,6 @@
 #!/bin/sh
-# 1) .md 파일 커밋 차단 (.gitignore 우회 git add -f 대비)
-md=$(git diff --cached --name-only --diff-filter=ACMR | grep -Ei '\.md$')
+# 1) .md 파일 커밋 차단 (.gitignore 우회 git add -f 대비). 예외: 루트 README.md
+md=$(git diff --cached --name-only --diff-filter=ACMR | grep -Ei '\.md$' | grep -vx 'README.md')
 if [ -n "$md" ]; then
   echo "[pre-commit] .md 파일은 커밋할 수 없습니다:" >&2
   echo "$md" >&2

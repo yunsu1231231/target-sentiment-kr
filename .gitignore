@@ -1,6 +1,8 @@
 # 문서(.md)는 저장소에 커밋하지 않는다 (사용자 요청)
 *.md
 *.MD
+# 예외: 루트 README.md는 GitHub 공개용으로 커밋한다
+!/README.md
 
 # Python
 .venv/
