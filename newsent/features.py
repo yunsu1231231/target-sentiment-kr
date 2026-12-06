@@ -44,6 +44,7 @@ class Encoder:
         from transformers.utils import logging as hf_logging
 
         hf_logging.set_verbosity_error()  # 분류 헤드 미사용 경고(의도된 동작) 숨김
+        hf_logging.disable_progress_bar()
 
         self.tok = AutoTokenizer.from_pretrained(path)
         self.model = AutoModel.from_pretrained(path).eval()

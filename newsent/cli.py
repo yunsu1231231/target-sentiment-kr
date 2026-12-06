@@ -3,11 +3,16 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
+import warnings
 import sys
 
 from . import ABSTAIN, LABELS
 from .news import fetch_google_news, read_lines
 from .service import Analyzer
+
+os.environ.setdefault("HF_HUB_DISABLE_IMPLICIT_TOKEN", "1")
+warnings.filterwarnings("ignore")
 
 KO = {"POSITIVE": "긍정", "NEUTRAL": "중립", "NEGATIVE": "부정", ABSTAIN: "판정보류",
       "NOT_MENTIONED": "대상 미언급"}
