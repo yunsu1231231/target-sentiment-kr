@@ -27,3 +27,6 @@ models/
 Thumbs.db
 .vscode/
 .idea/
+
+# 예측 상세(데이터셋 문장 포함)는 커밋하지 않음
+results/preds/

@@ -63,3 +63,17 @@ def test_summarize_excludes_not_mentioned():
 def test_split_source():
     assert split_source("삼성전자 실적 개선 - 연합뉴스") == ("삼성전자 실적 개선", "연합뉴스")
     assert split_source("제목만") == ("제목만", "")
+
+
+def test_find_mention_aliases_and_boundaries():
+    from newsent.matching import find_mention
+
+    al = {"한국전력": ["한전"], "현대자동차": ["현대차"], "SK하이닉스": ["하이닉스", "SK하닉", "하닉"],
+          "카카오": []}
+    assert find_mention("엑셈, 한전 사업 수주", "한국전력", al) == "한전"
+    assert find_mention("대한전선 수주 확대", "한국전력", al) is None      # 앞 글자 한글
+    assert find_mention("한전KPS 실적 발표", "한국전력", al) is None       # 다른 기업
+    assert find_mention("현대차그룹 인사 단행", "현대자동차", al) is None   # 그룹 뉴스
+    assert find_mention("현대차, 中서 승부수", "현대자동차", al) == "현대차"
+    assert find_mention("SK하닉 순매수 1위", "SK하이닉스", al) == "SK하닉"  # 긴 별칭 우선
+    assert find_mention("'AI카카오'는 없다", "카카오", al) == "카카오"

@@ -41,6 +41,9 @@ def target_token_mask(offsets, text: str, target: str) -> np.ndarray:
 class Encoder:
     def __init__(self, path: str = BASE_MODEL):
         from transformers import AutoModel, AutoTokenizer
+        from transformers.utils import logging as hf_logging
+
+        hf_logging.set_verbosity_error()  # 분류 헤드 미사용 경고(의도된 동작) 숨김
 
         self.tok = AutoTokenizer.from_pretrained(path)
         self.model = AutoModel.from_pretrained(path).eval()

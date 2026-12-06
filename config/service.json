@@ -1,0 +1,13 @@
+{
+ "encoder": "snunlp/KR-FinBert-SC (frozen)",
+ "head": "LogisticRegressionCV on cls_target",
+ "C": 0.003,
+ "threshold": 0.62,
+ "threshold_rule": "dev accuracy on answered >= 0.85, max coverage",
+ "dev_at_threshold": {
+  "threshold": 0.62,
+  "coverage": 0.7658,
+  "accuracy": 0.85
+ },
+ "version": "1"
+}

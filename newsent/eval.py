@@ -73,7 +73,7 @@ def run(split: str, methods: list[str]) -> dict:
             out[f"p_{l}"] = proba[:, i].round(4)
         out.to_csv(PREDS / f"{m}_{split}.csv", index=False, encoding="utf-8-sig")
         print(f"{m:22s} acc={res['accuracy']:.4f} macroF1={res['macro_f1']:.4f} "
-              f"conflict_acc={res.get('accuracy_conflict', 0):.4f} ({sec:.0f}s)")
+              f"conflict_acc={res.get('accuracy_conflict', 0):.4f} ({sec:.0f}s)", flush=True)
     return summary
 
 
