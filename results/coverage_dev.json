@@ -1,0 +1,167 @@
+[
+ {
+  "threshold": 0.34,
+  "coverage": 1.0,
+  "accuracy": 0.7658
+ },
+ {
+  "threshold": 0.36,
+  "coverage": 0.9985,
+  "accuracy": 0.7669
+ },
+ {
+  "threshold": 0.38,
+  "coverage": 0.9962,
+  "accuracy": 0.7672
+ },
+ {
+  "threshold": 0.4,
+  "coverage": 0.9901,
+  "accuracy": 0.7696
+ },
+ {
+  "threshold": 0.42,
+  "coverage": 0.9856,
+  "accuracy": 0.7724
+ },
+ {
+  "threshold": 0.44,
+  "coverage": 0.9787,
+  "accuracy": 0.7747
+ },
+ {
+  "threshold": 0.46,
+  "coverage": 0.965,
+  "accuracy": 0.7786
+ },
+ {
+  "threshold": 0.48,
+  "coverage": 0.946,
+  "accuracy": 0.7862
+ },
+ {
+  "threshold": 0.5,
+  "coverage": 0.9262,
+  "accuracy": 0.7939
+ },
+ {
+  "threshold": 0.52,
+  "coverage": 0.8943,
+  "accuracy": 0.8019
+ },
+ {
+  "threshold": 0.54,
+  "coverage": 0.8707,
+  "accuracy": 0.8079
+ },
+ {
+  "threshold": 0.56,
+  "coverage": 0.8441,
+  "accuracy": 0.8198
+ },
+ {
+  "threshold": 0.58,
+  "coverage": 0.8251,
+  "accuracy": 0.8295
+ },
+ {
+  "threshold": 0.6,
+  "coverage": 0.7962,
+  "accuracy": 0.8405
+ },
+ {
+  "threshold": 0.62,
+  "coverage": 0.7658,
+  "accuracy": 0.85
+ },
+ {
+  "threshold": 0.64,
+  "coverage": 0.7407,
+  "accuracy": 0.8522
+ },
+ {
+  "threshold": 0.66,
+  "coverage": 0.7148,
+  "accuracy": 0.8596
+ },
+ {
+  "threshold": 0.68,
+  "coverage": 0.6913,
+  "accuracy": 0.8614
+ },
+ {
+  "threshold": 0.7,
+  "coverage": 0.654,
+  "accuracy": 0.8686
+ },
+ {
+  "threshold": 0.72,
+  "coverage": 0.6281,
+  "accuracy": 0.8705
+ },
+ {
+  "threshold": 0.74,
+  "coverage": 0.5871,
+  "accuracy": 0.8834
+ },
+ {
+  "threshold": 0.76,
+  "coverage": 0.5567,
+  "accuracy": 0.8907
+ },
+ {
+  "threshold": 0.78,
+  "coverage": 0.5194,
+  "accuracy": 0.896
+ },
+ {
+  "threshold": 0.8,
+  "coverage": 0.4875,
+  "accuracy": 0.9002
+ },
+ {
+  "threshold": 0.82,
+  "coverage": 0.4548,
+  "accuracy": 0.898
+ },
+ {
+  "threshold": 0.84,
+  "coverage": 0.4114,
+  "accuracy": 0.9002
+ },
+ {
+  "threshold": 0.86,
+  "coverage": 0.3749,
+  "accuracy": 0.9006
+ },
+ {
+  "threshold": 0.88,
+  "coverage": 0.3118,
+  "accuracy": 0.9195
+ },
+ {
+  "threshold": 0.9,
+  "coverage": 0.2616,
+  "accuracy": 0.9244
+ },
+ {
+  "threshold": 0.92,
+  "coverage": 0.2061,
+  "accuracy": 0.9373
+ },
+ {
+  "threshold": 0.94,
+  "coverage": 0.1331,
+  "accuracy": 0.9657
+ },
+ {
+  "threshold": 0.96,
+  "coverage": 0.0798,
+  "accuracy": 0.9714
+ },
+ {
+  "threshold": 0.98,
+  "coverage": 0.0259,
+  "accuracy": 0.9706
+ }
+]
