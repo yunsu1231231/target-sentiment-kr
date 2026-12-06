@@ -1,0 +1,29 @@
+# 문서(.md)는 저장소에 커밋하지 않는다 (사용자 요청)
+*.md
+*.MD
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# 모델/데이터 캐시 (재현 스크립트로 다시 받을 수 있음)
+.cache/
+data/raw/
+models/
+
+# 비밀정보
+.env
+.env.*
+*.key
+
+# Claude Code 개인 설정
+.claude/settings.local.json
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

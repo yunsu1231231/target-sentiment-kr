@@ -1,0 +1,19 @@
+#!/bin/sh
+# 1) .md 파일 커밋 차단 (.gitignore 우회 git add -f 대비)
+md=$(git diff --cached --name-only --diff-filter=ACMR | grep -Ei '\.md$')
+if [ -n "$md" ]; then
+  echo "[pre-commit] .md 파일은 커밋할 수 없습니다:" >&2
+  echo "$md" >&2
+  exit 1
+fi
+
+# 2) 비밀정보 파일/키 패턴 차단
+if git diff --cached --name-only --diff-filter=ACMR | grep -Eq '(^|/)\.env($|\.)'; then
+  echo "[pre-commit] .env 파일은 커밋할 수 없습니다." >&2
+  exit 1
+fi
+if git diff --cached -U0 | grep -E '^\+' | grep -Eq 'sk-ant-[A-Za-z0-9_-]{10,}|hf_[A-Za-z0-9]{20,}|secret_[A-Za-z0-9]{20,}'; then
+  echo "[pre-commit] API 키로 보이는 문자열이 포함되어 있습니다." >&2
+  exit 1
+fi
+exit 0

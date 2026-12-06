@@ -1,0 +1,19 @@
+#!/bin/sh
+# 커밋 메시지 규칙 검사
+#  1) 제목: <type>(<scope>)?: <요약>   (Conventional Commits)
+#  2) AI 공동 작성자 표기 / 자동 생성 문구 금지
+msg_file="$1"
+subject=$(grep -v '^#' "$msg_file" | sed -n '1p')
+
+types='feat|fix|docs|test|refactor|perf|chore|build|ci|data|eval|style|revert'
+if ! printf '%s' "$subject" | grep -Eq "^($types)(\([a-z0-9_-]+\))?!?: .{1,72}$"; then
+  echo "[commit-msg] 제목 형식 오류: '$subject'" >&2
+  echo "  형식: <type>(<scope>): <요약>  (type: $types, 요약 72자 이내)" >&2
+  exit 1
+fi
+
+if grep -v '^#' "$msg_file" | grep -Eiq 'co-authored-by:.*(claude|anthropic)|generated with .*claude|noreply@anthropic\.com'; then
+  echo "[commit-msg] AI 공동 작성자/자동 생성 문구가 포함되어 있습니다. 제거 후 다시 커밋하세요." >&2
+  exit 1
+fi
+exit 0
